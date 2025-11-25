@@ -16,7 +16,7 @@ This project helps to quickly create a **CSV report** about VM status in your VM
 You must define authentication information directly in your running shell or in your `.bashrc`/`.zshrc` file.
 
 ```bash
-export GOVC_URL="[https://yourvcenter.corp.com/sdk](https://yourvcenter.corp.com/sdk)"
+export GOVC_URL="https://yourvcenter.corp.com/sdk"
 export GOVC_USERNAME="account_id"
 export GOVC_PASSWORD="account_password"
 export GOVC_INSECURE=1 # Set this to 1 if you use a self-signed certificate
